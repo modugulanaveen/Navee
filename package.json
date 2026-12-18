@@ -1,0 +1,26 @@
+{
+  "name": "vetandesk",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --open",
+    "test": "node --test tests/payroll.mjs tests/reports.mjs",
+    "build": "vite build",
+    "preview": "vite preview --open"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "@fontsource-variable/inter": "5.3.2",
+    "lucide-react": "0.540.0",
+    "jspdf": "4.2.1",
+    "jszip": "3.10.2"
+  },
+  "devDependencies": {
+    "vite": "7.3.8"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}

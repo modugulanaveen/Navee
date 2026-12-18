@@ -1,0 +1,37 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "VetanDesk - First run",
+      "dependsOrder": "sequence",
+      "dependsOn": ["VetanDesk - Install packages", "VetanDesk - Start app"],
+      "problemMatcher": []
+    },
+    {
+      "label": "VetanDesk - Start app",
+      "type": "process",
+      "command": "npm",
+      "args": ["run", "dev"],
+      "windows": {
+        "command": "cmd.exe",
+        "args": ["/d", "/c", "npm.cmd", "run", "dev"]
+      },
+      "options": { "cwd": "${workspaceFolder}" },
+      "presentation": { "reveal": "always", "panel": "dedicated" },
+      "problemMatcher": []
+    },
+    {
+      "label": "VetanDesk - Install packages",
+      "type": "process",
+      "command": "npm",
+      "args": ["ci"],
+      "windows": {
+        "command": "cmd.exe",
+        "args": ["/d", "/c", "npm.cmd", "ci"]
+      },
+      "options": { "cwd": "${workspaceFolder}" },
+      "presentation": { "reveal": "always", "panel": "dedicated" },
+      "problemMatcher": []
+    }
+  ]
+}
