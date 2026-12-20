@@ -9,7 +9,7 @@ export const defaultRules = {
   standard: 75000,
 };
 export const defaultCompany = {
-  name: "DestinMe Private Limited",
+  name: "Company Name",
   address: "KPHB, Hyderabad, Telangana 500072",
   logo: null,
 };

@@ -201,7 +201,7 @@ export async function makePDF(row, company = defaultCompany) {
   ]);
   const logo =
     company.logo ||
-    "data:image/png;base64," + (await fetchAsset("DestinMe.png"));
+    "data:image/png;base64," + (await fetchAsset("CompanyLogo.png"));
   const pdf = new jsPDF({
     unit: "pt",
     format: "a4",

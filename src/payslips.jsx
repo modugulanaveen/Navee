@@ -96,7 +96,7 @@ export function Payslips() {
           <section className="card slip">
             <div className="sliphead">
               <img
-                src={company.logo || "/DestinMe.png"}
+                src={company.logo || "/CompanyLogo.png"}
                 alt={company.name + " logo"}
               />
               <div>

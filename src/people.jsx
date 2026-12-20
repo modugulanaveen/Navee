@@ -846,7 +846,7 @@ export function Settings() {
             <h2>Company branding</h2>
             <div className="branding-preview">
               <img
-                src={companyDraft.logo || "/DestinMe.png"}
+                src={companyDraft.logo || "/CompanyLogo.png"}
                 alt="Company logo preview"
               />
               <div>
